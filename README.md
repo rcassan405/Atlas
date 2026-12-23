@@ -32,3 +32,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Agenda semanal navegable con tareas fechadas, cambio de estado y creación desde un día.
+
+## Versión 5
+
+Exportación de tareas fechadas a ICS y progreso agrupado por etiquetas.
+
+Biblioteca de hasta 12 espacios locales: Tareas, notas y sesiones registradas; reinicia el temporizador. Carga y deshacer carga.
