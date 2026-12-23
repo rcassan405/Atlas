@@ -21,3 +21,10 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Fechas límite, filtros por estado, orden por prioridad o fecha y búsqueda.
 - Edición de tareas e importación del espacio.
 - Temporizador que se conserva al recargar y contador de sesiones.
+
+## Novedades v3
+
+- Vista Kanban y lista tradicional, con etiquetas.
+- Panel de pendientes, vencimientos y tareas de hoy.
+- Historial y tiempo acumulado de sesiones de concentración; edición de fechas.
+- Tema claro/oscuro independiente, con preferencia local.
