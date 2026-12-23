@@ -28,3 +28,7 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Panel de pendientes, vencimientos y tareas de hoy.
 - Historial y tiempo acumulado de sesiones de concentración; edición de fechas.
 - Tema claro/oscuro independiente, con preferencia local.
+
+## Versión 4
+
+Agenda semanal navegable con tareas fechadas, cambio de estado y creación desde un día.
