@@ -15,3 +15,9 @@ Sube los archivos a un repositorio propio. En Settings → Pages, selecciona Dep
 
 ## Tecnología
 HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corresponde. No requiere claves ni servicios externos.
+
+## Novedades v2
+
+- Fechas límite, filtros por estado, orden por prioridad o fecha y búsqueda.
+- Edición de tareas e importación del espacio.
+- Temporizador que se conserva al recargar y contador de sesiones.
